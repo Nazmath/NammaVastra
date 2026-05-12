@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1074166537015",
+    "project_id": "namma-vastra-e4650",
+    "storage_bucket": "namma-vastra-e4650.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1074166537015:android:8024d1a7d03a0ac82898b2",
+        "android_client_info": {
+          "package_name": "com.example.nammavastra"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCsmYgEwfkA0SzBhgYxrITtp8ZYunKMeZw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

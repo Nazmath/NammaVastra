@@ -1,0 +1,17 @@
+# Ignore EVERYTHING
+/*
+
+# Allow only these folders/files
+!/app/
+!/gradle/
+!/build.gradle.kts
+!/settings.gradle.kts
+!/gradle.properties
+!/gradlew
+!/gradlew.bat
+!/.gitignore
+!/google-services.json
+
+# Inside the allowed folders, still ignore the junk
+/app/build/
+.gradle/
