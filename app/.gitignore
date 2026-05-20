@@ -1,17 +1,14 @@
-# Ignore EVERYTHING
-/*
+*.iml
+.gradle
+/local.properties
+/.idea/
+.DS_Store
+/build
+/captures
+.externalNativeBuild
+.cxx
 
-# Allow only these folders/files
-!/app/
-!/gradle/
-!/build.gradle.kts
-!/settings.gradle.kts
-!/gradle.properties
-!/gradlew
-!/gradlew.bat
-!/.gitignore
-!/google-services.json
+# app build folder
+app/build/
 
-# Inside the allowed folders, still ignore the junk
-/app/build/
-.gradle/
+# keep source code
